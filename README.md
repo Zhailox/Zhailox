@@ -4,7 +4,7 @@
 
 **`Si existe se puede optimizar`**
 
-Desarrollo de software full-stack, sistemas optimos para recursos limitados y videojuegos indie.
+Desarrollador de software full-stack, sistemas optimos para recursos limitados y videojuegos indie.
 
 <br />
 
