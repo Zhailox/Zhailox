@@ -53,8 +53,6 @@ Desarrollador orientado a soluciones modulares, limpias y ligeras. Trabajo tanto
 **Desarrollo de Videojuegos**
 
 ![Lua](https://img.shields.io/badge/Lua-0B0F14?style=for-the-badge&logo=lua&logoColor=3DF2E0)
-![TIC-80](https://img.shields.io/badge/TIC--80-0B0F14?style=for-the-badge)
-![LOVE](https://img.shields.io/badge/L%C3%96VE%20(Love2D)-0B0F14?style=for-the-badge)
 ![Python](https://img.shields.io/badge/Python-0B0F14?style=for-the-badge&logo=python&logoColor=3DF2E0)
 
 **Hardware, Sistemas y Herramientas**
